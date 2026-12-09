@@ -15,6 +15,7 @@ employer deliverables, client case studies, or evidence of measured workplace sa
 | [Workforce capacity and recruitment](projects/01-workforce-reporting) | Where are capacity gaps and long-open vacancies? | SQL, 120-position register, calculated results, static preview, Power BI build guide and DAX |
 | [SQL data quality investigation](projects/02-sql-data-quality) | Which employee records can be used, and which need source-owner review? | Runnable SQLite queries, version selection, mapping, exception log and reconciliation |
 | [Hospitality profitability](projects/03-hospitality-profitability) | How do channel fees and seasonal demand affect operating surplus? | 144 synthetic sales records, SQL, formula-based Excel workbook, chart and findings |
+| [Invoice Review Pipeline](projects/04-invoice-review-pipeline) | How can invoice fields be extracted and checked before a person reviews them? | Importable n8n workflow, synthetic invoices and Google Sheets setup |
 
 ### Workforce capacity
 

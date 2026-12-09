@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Synthetic invoice samples</title>
+<style>
+body { font: 17px/1.5 system-ui; margin: 3rem; color: #193544; }
+article { max-width: 36rem; margin-bottom: 4rem; }
+dl { display: grid; grid-template-columns: 11rem 1fr; gap: .5rem; }
+dd { margin: 0; }
+@media print { article + article { break-before: page; } }
+</style>
+<article>
+<h1>Invoice DEMO-1048</h1><p>Synthetic sample for testing</p>
+<dl><dt>Supplier</dt><dd>Kauri Office Supplies (fictional)</dd>
+<dt>Invoice date</dt><dd>2026-12-01</dd><dt>Currency</dt><dd>NZD</dd>
+<dt>Subtotal</dt><dd>200.00</dd><dt>GST</dt><dd>30.00</dd><dt>Total</dt><dd>230.00</dd></dl>
+</article>
+<article>
+<h1>Invoice DEMO-1049</h1><p>Synthetic sample with a deliberately inconsistent total</p>
+<dl><dt>Supplier</dt><dd>Kauri Office Supplies (fictional)</dd>
+<dt>Invoice date</dt><dd>2026-12-02</dd><dt>Currency</dt><dd>NZD</dd>
+<dt>Subtotal</dt><dd>200.00</dd><dt>GST</dt><dd>30.00</dd><dt>Total</dt><dd>280.00</dd></dl>
+</article>
+</html>
